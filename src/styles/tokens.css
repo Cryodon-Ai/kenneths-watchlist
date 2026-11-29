@@ -1,0 +1,15 @@
+:root {
+  --bg: #0b0b10; --bg-2: #13131b; --bg-3: #1c1c27; --line: #2a2a38; --text: #f2f0ea; --text-2: #b9b6c4; --text-3: #8d8a9c;
+  --accent: #ffb547; --accent-2: #ff5a5f; --ok: #3ddc97; --danger: #ff4d5e;
+  --cop: #3d7bff; --cop-2: #ff3b4e; --gang: #b3121b; --gang-2: #d4af37; --gamb: #128a4f; --gamb-2: #e8c14a; --time: #8b5cf6; --time-2: #22d3ee;
+  --radius: 14px; --radius-sm: 10px; --shadow: 0 10px 30px rgba(0,0,0,.45);
+  --font-display: 'Bebas Neue', 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-ui: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --tabbar-h: 62px; --topbar-h: 52px;
+  --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); --sal: env(safe-area-inset-left, 0px); --sar: env(safe-area-inset-right, 0px);
+  color-scheme: dark;
+}
+:root[data-theme='light'] {
+  --bg: #f6f4ef; --bg-2: #ffffff; --bg-3: #ece9e1; --line: #dcd8cd; --text: #17161c; --text-2: #4a4855; --text-3: #6e6b78;
+  --accent: #c76a00; --shadow: 0 8px 24px rgba(0,0,0,.12); color-scheme: light;
+}
